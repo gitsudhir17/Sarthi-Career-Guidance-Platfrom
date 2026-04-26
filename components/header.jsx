@@ -27,7 +27,7 @@ export default async function Header() {
       <nav className="container mx-auto px-4 h-16 flex items-center justify-between">
         <Link href='/'>
              <h1 className='h-12 py-1 w-auto object-contain font-extrabold font-playfair   text-lg md:text-2xl lg:text-3xl tracking-wide uppercase'>
-                SARTHI
+                Sarthi
              </h1>
            </Link>
 
